@@ -7,12 +7,13 @@
 `Private Assistant | Local Server Instance`
 
 ```text
-          .---.
-         /     \
-        |  (O)  |
-         \  _  /
-          '---'
-       [ ONLINE ]
+          .-------.
+         /   ___   \
+        |   ( o )   |
+        |    \___/  |
+         \         /
+          '-------'
+       [ SYSTEM READY ]
 ```
 
 ### ◈ CORE DIRECTIVES
