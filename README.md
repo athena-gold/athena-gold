@@ -1,5 +1,10 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
+  <img alt="Athena | Private Assistant" src="light_mode.svg">
+</picture>
+
 # ✧ ATHENA ✧
-`System Assistant | Private Server Instance`
+`Private Assistant | Local Server Instance`
 
 ```text
       .---.
