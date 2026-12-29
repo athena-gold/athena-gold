@@ -1,0 +1,176 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" role="img" aria-labelledby="owlTitle owlDesc">
+  <title id="owlTitle">Athena the Owl</title>
+  <desc id="owlDesc">An elegant owl with softly blinking eyes and a gently swaying head, perched on a branch beneath a crescent moon.</desc>
+
+  <style>
+    :root {
+      --bg: #fdfbf7;
+      --moon: #f2d98c;
+      --body: #8a6f4d;
+      --body-dark: #6e563a;
+      --belly: #f3e9d7;
+      --face: #f7f0e2;
+      --feather: #5d4a33;
+      --eye: #2b2118;
+      --iris: #e8b64c;
+      --beak: #d9a441;
+      --branch: #4a3b2a;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #14161d;
+        --moon: #f5d78e;
+        --body: #9c7f58;
+        --body-dark: #7a6040;
+        --belly: #e9dcc4;
+        --face: #efe4cd;
+        --feather: #463726;
+        --eye: #17120c;
+        --iris: #f0c25e;
+        --beak: #e0ad4a;
+        --branch: #33291d;
+      }
+    }
+
+    .bg { fill: var(--bg); }
+    .moon { fill: var(--moon); }
+    .branch { fill: var(--branch); }
+    .body { fill: var(--body); }
+    .body-dark { fill: var(--body-dark); }
+    .belly { fill: var(--belly); }
+    .face { fill: var(--face); }
+    .feather { fill: var(--feather); }
+    .beak { fill: var(--beak); }
+    .eye { fill: var(--eye); }
+    .iris { fill: var(--iris); }
+    .pupil { fill: var(--eye); }
+    .shine { fill: #ffffff; opacity: 0.85; }
+
+    /* Gentle head sway */
+    .head {
+      transform-origin: 200px 150px;
+      animation: sway 6s ease-in-out infinite;
+    }
+    @keyframes sway {
+      0%, 100% { transform: rotate(-1.6deg); }
+      50%      { transform: rotate(1.6deg); }
+    }
+
+    /* Blinking eyes */
+    .lid {
+      transform-origin: center;
+      transform-box: fill-box;
+      animation: blink 5.2s ease-in-out infinite;
+    }
+    @keyframes blink {
+      0%, 91%, 100% { transform: scaleY(0); }
+      94%           { transform: scaleY(1); }
+      97%           { transform: scaleY(0); }
+    }
+
+    /* Slow breathing of the body */
+    .breath {
+      transform-origin: 200px 260px;
+      animation: breath 6s ease-in-out infinite;
+    }
+    @keyframes breath {
+      0%, 100% { transform: scaleY(1); }
+      50%      { transform: scaleY(1.015); }
+    }
+
+    /* Twinkling stars */
+    .star { fill: var(--moon); animation: twinkle 4s ease-in-out infinite; }
+    .star.s2 { animation-delay: 1.3s; }
+    .star.s3 { animation-delay: 2.6s; }
+    @keyframes twinkle {
+      0%, 100% { opacity: 0.25; }
+      50%      { opacity: 0.9; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .head, .lid, .breath, .star { animation: none; }
+    }
+  </style>
+
+  <!-- Background -->
+  <rect class="bg" width="400" height="400"/>
+
+  <!-- Moon and stars -->
+  <circle class="moon" cx="330" cy="70" r="26"/>
+  <circle class="bg" cx="342" cy="62" r="22"/>
+  <circle class="star" cx="60" cy="60" r="3"/>
+  <circle class="star s2" cx="110" cy="100" r="2.2"/>
+  <circle class="star s3" cx="300" cy="140" r="2.5"/>
+
+  <!-- Branch -->
+  <rect class="branch" x="40" y="330" width="320" height="14" rx="7"/>
+  <rect class="branch" x="250" y="318" width="14" height="26" rx="7"/>
+
+  <!-- Owl body (breathing) -->
+  <g class="breath">
+    <!-- Tail feathers -->
+    <path class="body-dark" d="M170 320 L150 352 L185 336 Z"/>
+    <path class="body-dark" d="M230 320 L250 352 L215 336 Z"/>
+
+    <!-- Body -->
+    <ellipse class="body" cx="200" cy="250" rx="78" ry="92"/>
+
+    <!-- Wings -->
+    <path class="body-dark" d="M128 210 C104 250 112 300 148 322 C138 280 140 240 152 214 Z"/>
+    <path class="body-dark" d="M272 210 C296 250 288 300 252 322 C262 280 260 240 248 214 Z"/>
+
+    <!-- Belly -->
+    <ellipse class="belly" cx="200" cy="268" rx="52" ry="66"/>
+
+    <!-- Belly feather scallops -->
+    <g class="feather" opacity="0.55">
+      <path d="M172 236 q14 12 28 0 q14 12 28 0" fill="none" stroke="var(--feather)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M166 262 q16 13 34 0 q16 13 34 0" fill="none" stroke="var(--feather)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M172 288 q14 12 28 0 q14 12 28 0" fill="none" stroke="var(--feather)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M180 312 q10 10 20 0 q10 10 20 0" fill="none" stroke="var(--feather)" stroke-width="3" stroke-linecap="round"/>
+    </g>
+
+    <!-- Feet -->
+    <g class="beak">
+      <path d="M178 328 q-6 14 8 14 q12 0 10 -14 Z"/>
+      <path d="M204 328 q-6 14 8 14 q12 0 10 -14 Z"/>
+    </g>
+  </g>
+
+  <!-- Head (swaying) -->
+  <g class="head">
+    <!-- Ear tufts -->
+    <path class="body" d="M138 92 C120 58 132 34 152 26 C150 52 158 74 172 88 Z"/>
+    <path class="body" d="M262 92 C280 58 268 34 248 26 C250 52 242 74 228 88 Z"/>
+    <path class="body-dark" d="M146 84 C134 60 140 44 152 36 C152 56 158 72 168 82 Z"/>
+    <path class="body-dark" d="M254 84 C266 60 260 44 248 36 C248 56 242 72 232 82 Z"/>
+
+    <!-- Head -->
+    <ellipse class="body" cx="200" cy="130" rx="86" ry="74"/>
+
+    <!-- Facial disc -->
+    <path class="face" d="M200 78 C150 78 118 108 118 138 C118 172 156 196 200 196 C244 196 282 172 282 138 C282 108 250 78 200 78 Z"/>
+
+    <!-- Eye rings -->
+    <circle class="feather" cx="162" cy="132" r="34" opacity="0.35"/>
+    <circle class="feather" cx="238" cy="132" r="34" opacity="0.35"/>
+
+    <!-- Eyes -->
+    <circle class="eye" cx="162" cy="132" r="24"/>
+    <circle class="eye" cx="238" cy="132" r="24"/>
+    <circle class="iris" cx="162" cy="132" r="17"/>
+    <circle class="iris" cx="238" cy="132" r="17"/>
+    <circle class="pupil" cx="162" cy="132" r="9"/>
+    <circle class="pupil" cx="238" cy="132" r="9"/>
+    <circle class="shine" cx="157" cy="126" r="4"/>
+    <circle class="shine" cx="233" cy="126" r="4"/>
+
+    <!-- Eyelids (blink) -->
+    <ellipse class="lid face" cx="162" cy="132" rx="25" ry="25"/>
+    <ellipse class="lid face" cx="238" cy="132" rx="25" ry="25"/>
+
+    <!-- Beak -->
+    <path class="beak" d="M200 144 L186 164 C190 184 210 184 214 164 Z"/>
+    <path class="body-dark" d="M190 166 Q200 176 210 166 Q200 171 190 166 Z" opacity="0.5"/>
+  </g>
+</svg>

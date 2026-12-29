@@ -1,19 +1,27 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="dark_mode.svg">
-  <img alt="Athena | Private Assistant" src="light_mode.svg">
-</picture>
+<p align="center">
+  <img src="owl.svg" alt="Athena the Owl" width="240">
+</p>
 
 # ✧ ATHENA ✧
 `Private Assistant | Local Server Instance`
 
 ```text
-          .-------.
-         /   ___   \
-        |   ( o )   |
-        |    \___/  |
-         \         /
-          '-------'
-       [ SYSTEM READY ]
+            .-~~~-.
+          .'       '.
+        .'  .-~~~-.  '.
+       /   /       \   \
+      |   |  O   O  |   |
+      |   |    ^    |   |
+       \   \  ___  /   /
+        '.  '-.---.'  .'
+          '.    .'
+            '-..-'
+        .-~~~~~~~~~~~~~~-
+       /                 \
+      |   A T H E N A     |
+      |   [ SYSTEM READY ]|
+       \                 /
+        '-~~~~~~~~~~~~~~-'
 ```
 
 ### ◈ CORE DIRECTIVES
